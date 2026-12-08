@@ -1,0 +1,17 @@
+{
+  "name": "Cấp phù hiệu xe (MẪU - cần chỉnh theo form thật)",
+  "_note": "fields[i] = cột thứ i trong Excel, giữ đúng thứ tự. Cột không dùng thì để type 'skip'. Label/name bên dưới là phỏng đoán, phải đối chiếu với form thật.",
+  "fields": [
+    { "col": "STT",                  "type": "skip" },
+    { "col": "Biển số xe",           "type": "text",   "find": { "label": "Biển kiểm soát" } },
+    { "col": "Loại phù hiệu",        "type": "select", "find": { "label": "Loại phù hiệu" } },
+    { "col": "Nhãn hiệu",            "type": "text",   "find": { "label": "Nhãn hiệu" } },
+    { "col": "Trọng tải / Số chỗ",   "type": "text",   "find": { "label": "Trọng tải" } },
+    { "col": "Năm sản xuất",         "type": "text",   "find": { "label": "Năm sản xuất" } },
+    { "col": "Chủ sở hữu",           "type": "text",   "find": { "label": "Tên chủ xe" } },
+    { "col": "Tỉnh/Thành phố",       "type": "select", "find": { "label": "Tỉnh/Thành phố" } },
+    { "col": "Phường/Xã",            "type": "select", "find": { "label": "Phường/Xã" }, "timeout": 8000 },
+    { "col": "Địa chỉ",              "type": "text",   "find": { "label": "Địa chỉ" } },
+    { "col": "Ngày hết hạn đăng kiểm", "type": "date", "find": { "label": "Hạn đăng kiểm" } }
+  ]
+}

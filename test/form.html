@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head><meta charset="utf-8"><title>Form giả lập</title></head>
+<body>
+  <!-- Giả lập form có label rời, select phụ thuộc load chậm, để test filler.js -->
+  <div class="form-group"><label for="bks">Biển kiểm soát <span>*</span></label><input id="bks"></div>
+  <div class="form-group"><span class="control-label">Loại phù hiệu</span>
+    <select name="loaiPH"><option value="">--Chọn--</option><option value="1">Xe tải</option><option value="2">Xe hợp đồng</option></select></div>
+  <div class="form-group"><label>Nhãn hiệu</label><div><input name="nhanHieu"></div></div>
+  <div class="form-group"><label>Trọng tải</label><input name="trongTai"></div>
+  <div class="form-group"><label>Năm sản xuất</label><input name="namSX"></div>
+  <div class="form-group"><label>Tên chủ xe</label><input name="chuXe"></div>
+  <div class="form-group"><label>Tỉnh/Thành phố</label>
+    <select id="tinh"><option value="">--Chọn--</option><option value="79">Thành phố Hồ Chí Minh</option><option value="01">Thành phố Hà Nội</option></select></div>
+  <div class="form-group"><label>Phường/Xã</label><select id="xa"><option value="">--Chọn--</option></select></div>
+  <div class="form-group"><label>Địa chỉ</label><textarea name="diaChi"></textarea></div>
+  <div class="form-group"><label>Hạn đăng kiểm</label><input name="hanDK" placeholder="dd/mm/yyyy"></div>
+  <script>
+    const XA = { '79': ['Phường Bến Thành', 'Phường Sài Gòn'], '01': ['Phường Hoàn Kiếm'] };
+    document.getElementById('tinh').addEventListener('change', (e) => {
+      const xa = document.getElementById('xa');
+      xa.innerHTML = '<option value="">--Chọn--</option>';
+      setTimeout(() => {
+        (XA[e.target.value] || []).forEach((t, i) => xa.add(new Option(t, e.target.value + i)));
+      }, 600); // giả lập API chậm
+    });
+    window.changes = [];
+    document.addEventListener('change', (e) => window.changes.push(e.target.id || e.target.name));
+  </script>
+</body>
+</html>

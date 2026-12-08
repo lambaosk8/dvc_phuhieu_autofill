@@ -1,0 +1,9 @@
+# Dữ liệu thật không đưa vào repo
+*.xlsx
+*.xls
+*.csv
+data/
+
+.DS_Store
+__pycache__/
+*.zip

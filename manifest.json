@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "DVC Phù hiệu Autofill",
+  "version": "0.1.0",
+  "description": "Copy 1 dòng từ Excel, bấm Fill để điền vào form Dịch vụ công. Không tự nộp.",
+  "permissions": ["clipboardRead", "activeTab", "scripting"],
+  "host_permissions": ["https://*.gov.vn/*"],
+  "action": {
+    "default_popup": "src/popup.html",
+    "default_title": "DVC Autofill (Alt+Shift+F)"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+F" },
+      "description": "Mở popup Fill"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>DVC Autofill</title>
+  <style>
+    body { font: 13px/1.4 system-ui, sans-serif; width: 380px; margin: 0; padding: 12px; color: #1f2937; }
+    h1 { font-size: 14px; margin: 0 0 8px; }
+    .muted { color: #6b7280; font-size: 12px; }
+    .warn { color: #b45309; }
+    .err { color: #dc2626; }
+    table { width: 100%; border-collapse: collapse; margin: 8px 0; }
+    td { padding: 3px 4px; border-bottom: 1px solid #f3f4f6; vertical-align: top; word-break: break-word; }
+    td:first-child { color: #6b7280; width: 40%; }
+    button { width: 100%; padding: 8px; font-size: 14px; font-weight: 600; border: 0; border-radius: 6px;
+             background: #2563eb; color: #fff; cursor: pointer; }
+    button:disabled { background: #9ca3af; cursor: default; }
+    .s-ok { color: #16a34a; } .s-notfound, .s-novalue, .s-error { color: #dc2626; } .s-empty { color: #9ca3af; }
+    #result { margin-top: 8px; }
+  </style>
+</head>
+<body>
+  <h1>DVC Autofill</h1>
+  <div id="mapping" class="muted"></div>
+  <div id="clip"></div>
+  <button id="fill" disabled>Fill</button>
+  <div id="result"></div>
+  <p class="muted">Chỉ điền form. Kiểm tra lại rồi tự bấm Nộp.</p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
